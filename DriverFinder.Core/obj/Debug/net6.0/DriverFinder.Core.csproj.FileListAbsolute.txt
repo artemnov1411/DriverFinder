@@ -1,0 +1,12 @@
+C:\Projects\DriverFinder\DriverFinder.Core\bin\Debug\net6.0\DriverFinder.Core.deps.json
+C:\Projects\DriverFinder\DriverFinder.Core\bin\Debug\net6.0\DriverFinder.Core.dll
+C:\Projects\DriverFinder\DriverFinder.Core\bin\Debug\net6.0\DriverFinder.Core.pdb
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.csproj.AssemblyReference.cache
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.AssemblyInfoInputs.cache
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.AssemblyInfo.cs
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.csproj.CoreCompileInputs.cache
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.dll
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\refint\DriverFinder.Core.dll
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\DriverFinder.Core.pdb
+C:\Projects\DriverFinder\DriverFinder.Core\obj\Debug\net6.0\ref\DriverFinder.Core.dll

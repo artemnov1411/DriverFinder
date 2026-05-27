@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "GIX89VUSxK3cO9+Qbxheq6GCXVNkyG6IWjoLVIqYRpw=",
+  "Source": "DriverFinder.Api",
+  "BasePath": "_content/DriverFinder.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

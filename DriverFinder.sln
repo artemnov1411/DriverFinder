@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverFinder.Api", "DriverFinder.Api\DriverFinder.Api.csproj", "{C2332964-6A0B-49AF-B9E1-3CDE3BDBA83E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverFinder.Core", "DriverFinder.Core\DriverFinder.Core.csproj", "{CA274780-FBDA-4D47-BCE7-31ABDF41551C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverFinder.Tests", "DriverFinder.Tests\DriverFinder.Tests.csproj", "{918BF119-7C01-424A-B9C3-2CA1F5CB3B4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverFinder.Benchmarks", "DriverFinder.Benchmarks\DriverFinder.Benchmarks.csproj", "{717514ED-8ABE-4F9D-9B9C-E630A5CF0D1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2332964-6A0B-49AF-B9E1-3CDE3BDBA83E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2332964-6A0B-49AF-B9E1-3CDE3BDBA83E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2332964-6A0B-49AF-B9E1-3CDE3BDBA83E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2332964-6A0B-49AF-B9E1-3CDE3BDBA83E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA274780-FBDA-4D47-BCE7-31ABDF41551C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA274780-FBDA-4D47-BCE7-31ABDF41551C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA274780-FBDA-4D47-BCE7-31ABDF41551C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA274780-FBDA-4D47-BCE7-31ABDF41551C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{918BF119-7C01-424A-B9C3-2CA1F5CB3B4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{918BF119-7C01-424A-B9C3-2CA1F5CB3B4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{918BF119-7C01-424A-B9C3-2CA1F5CB3B4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{918BF119-7C01-424A-B9C3-2CA1F5CB3B4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{717514ED-8ABE-4F9D-9B9C-E630A5CF0D1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{717514ED-8ABE-4F9D-9B9C-E630A5CF0D1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{717514ED-8ABE-4F9D-9B9C-E630A5CF0D1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{717514ED-8ABE-4F9D-9B9C-E630A5CF0D1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
